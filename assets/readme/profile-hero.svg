@@ -1,53 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
   <title id="title">初心 Yearth 的 GitHub Profile</title>
-  <desc id="desc">前端与产品工程师，关注 AI 工具、真实用户体验和开源协作</desc>
+  <desc id="desc">前端与产品工程师，展示 palbreed、kimiusage、Mineradio 三件作品以及 AI 工具与开源方向</desc>
   <defs>
-    <clipPath id="avatar-clip"><circle cx="122" cy="178" r="66" /></clipPath>
+    <clipPath id="avatar-clip"><rect x="58" y="52" width="104" height="104" rx="26" /></clipPath>
     <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#161B22" />
       <stop offset="1" stop-color="#111820" />
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="1" opacity="0.24" />
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#30363D" stroke-width="1" opacity="0.24" />
     </pattern>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="438" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2" />
-  <rect x="2" y="2" width="1196" height="436" rx="17" fill="url(#grid)" opacity="0.55" />
+  <rect x="1" y="1" width="1198" height="608" rx="20" fill="#0D1117" stroke="#30363D" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="606" rx="19" fill="url(#grid)" opacity="0.54" />
   <rect x="0" y="0" width="1200" height="5" rx="3" fill="#55D6BE" />
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <circle cx="122" cy="178" r="72" fill="#161B22" stroke="#55D6BE" stroke-width="2" />
-    <image x="56" y="112" width="132" height="132" href="avatar.png" xlink:href="avatar.png" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)" />
-    <circle cx="171" cy="227" r="10" fill="#55D6BE" stroke="#0D1117" stroke-width="5" />
+  <rect x="54" y="48" width="112" height="112" rx="29" fill="#161B22" stroke="#55D6BE" stroke-width="2" />
+  <image x="58" y="52" width="104" height="104" href="avatar.png" xlink:href="avatar.png" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)" />
+  <circle cx="154" cy="148" r="10" fill="#55D6BE" stroke="#0D1117" stroke-width="5" />
 
-    <text x="226" y="84" fill="#55D6BE" font-size="17" font-weight="600" letter-spacing="2">FRONTEND × OPEN SOURCE × AI TOOLS</text>
-    <text x="226" y="144" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="42" font-weight="700">初心 Yearth</text>
-    <text x="226" y="184" fill="#F3AD4C" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="21" font-weight="600">前端 / 产品工程师 · AI 工具与开源贡献者</text>
-    <text x="226" y="226" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">
-      <tspan x="226" dy="0">关注复杂交互、工程正确性与真实用户体验，</tspan>
-      <tspan x="226" dy="30">也持续参与 AI Agent 与开发者工具的开源建设。</tspan>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">
+    <text x="190" y="73" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="2">FRONTEND × OPEN SOURCE × AI TOOLS</text>
+    <text x="190" y="122" fill="#F0F6FC" font-size="46" font-weight="700">初心 Yearth</text>
+    <text x="190" y="158" fill="#F3AD4C" font-size="24" font-weight="600">前端 / 产品工程师 · AI 工具与开源贡献者</text>
+    <text x="58" y="218" fill="#C9D1D9" font-size="23">
+      <tspan x="58" dy="0">关注复杂交互、工程正确性与真实用户体验，也持续参与</tspan>
+      <tspan fill="#F3AD4C"> AI Agent</tspan><tspan fill="#C9D1D9"> 与开发者工具的开源建设。</tspan>
     </text>
-    <text x="56" y="350" fill="#8B949E" font-size="15">$ build --for real-users</text>
-    <rect x="56" y="370" width="515" height="1" fill="#30363D" />
-    <text x="56" y="404" fill="#8B949E" font-size="14">build → verify → contribute → repeat</text>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <rect x="704" y="48" width="438" height="154" rx="12" fill="url(#panel)" stroke="#30363D" />
-    <circle cx="730" cy="75" r="5" fill="#55D6BE" />
-    <text x="748" y="81" fill="#F0F6FC" font-size="19" font-weight="700">palbreed</text>
-    <text x="1112" y="81" fill="#8B949E" font-size="13" text-anchor="end">CLI × AI Skill</text>
-    <text x="730" y="119" fill="#55D6BE" font-size="15">route found</text>
-    <text x="730" y="148" fill="#C9D1D9" font-size="16">A → B → target</text>
-    <text x="730" y="177" fill="#8B949E" font-size="13">offline · shortest path · explainable</text>
+  <g transform="rotate(-1.4 221 428)">
+    <rect x="56" y="320" width="346" height="216" rx="14" fill="url(#panel)" stroke="#30363D" />
+    <text x="84" y="362" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">palbreed</text>
+    <text x="84" y="404" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="25" font-weight="700">离线最短配种路线</text>
+    <text x="84" y="438" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="19">面向玩家与 AI Agent 的</text>
+    <text x="84" y="466" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="19">确定性路线规划。</text>
+    <text x="84" y="510" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">CLI × AI Skill</text>
+  </g>
 
-    <rect x="704" y="222" width="438" height="154" rx="12" fill="url(#panel)" stroke="#30363D" />
-    <circle cx="730" cy="249" r="5" fill="#F3AD4C" />
-    <text x="748" y="255" fill="#F0F6FC" font-size="19" font-weight="700">kimiusage</text>
-    <text x="1112" y="255" fill="#8B949E" font-size="13" text-anchor="end">offline × private</text>
-    <text x="730" y="293" fill="#F3AD4C" font-size="15">local usage report</text>
-    <text x="730" y="322" fill="#C9D1D9" font-size="16">daily · weekly · monthly</text>
-    <text x="730" y="351" fill="#8B949E" font-size="13">tokens · cost · sessions</text>
+  <g transform="rotate(.9 600 405)">
+    <rect x="427" y="294" width="346" height="216" rx="14" fill="url(#panel)" stroke="#30363D" />
+    <text x="455" y="336" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">kimiusage</text>
+    <text x="455" y="378" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="25" font-weight="700">本地用量报告</text>
+    <text x="455" y="412" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="19">离线读取 Kimi Code 会话，</text>
+    <text x="455" y="440" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="19">按日、周、月与会话汇总。</text>
+    <text x="455" y="484" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">offline × private</text>
+  </g>
+
+  <g transform="rotate(1.5 973 430)">
+    <rect x="798" y="322" width="346" height="216" rx="14" fill="url(#panel)" stroke="#30363D" />
+    <text x="826" y="364" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">Mineradio</text>
+    <text x="826" y="406" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="25" font-weight="700">沉浸式音乐空间</text>
+    <text x="826" y="440" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="19">macOS 预览、电影感视觉</text>
+    <text x="826" y="468" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="19">与渐进式架构重构。</text>
+    <text x="826" y="512" fill="#F3AD4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Electron × macOS</text>
   </g>
 </svg>

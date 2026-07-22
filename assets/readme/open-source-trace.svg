@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1020" viewBox="0 0 1200 1020" role="img" aria-labelledby="title desc">
   <title id="title">Yearth 的开源参与轨迹</title>
-  <desc id="desc">纵向轨迹串联 Vercel Labs Skills、MoonshotAI Kimi Code、cosmtrek Mindwalk 与 yusukebe ax 四张仓库卡片</desc>
+  <desc id="desc">纵向轨迹串联 Vercel Labs Skills、MoonshotAI Kimi Code、vshulcz deja-vu、cosmtrek Mindwalk 与 yusukebe ax 五张仓库卡片</desc>
   <defs>
     <linearGradient id="trace" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55D6BE" /><stop offset=".52" stop-color="#58A6FF" /><stop offset="1" stop-color="#F3AD4C" /></linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161B22" /><stop offset="1" stop-color="#111820" /></linearGradient>
   </defs>
 
-  <rect x="78" y="54" width="3" height="712" rx="2" fill="url(#trace)" />
+  <rect x="78" y="54" width="3" height="912" rx="2" fill="url(#trace)" />
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">
     <g transform="translate(0 16)">
@@ -33,6 +33,17 @@
 
     <g transform="translate(0 416)">
       <rect x="46" y="48" width="68" height="68" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2" />
+      <text x="80" y="91" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">D</text>
+      <rect x="150" y="10" width="1020" height="168" rx="16" fill="url(#card)" stroke="#30363D" />
+      <text x="186" y="58" fill="#F0F6FC" font-size="30" font-weight="700">vshulcz / deja-vu</text>
+      <text x="186" y="91" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">vshulcz/deja-vu</text>
+      <text x="186" y="137" fill="#8B949E" font-size="22">跨 Coding Agent 检索与召回本地会话历史。</text>
+      <rect x="982" y="40" width="150" height="42" rx="21" fill="#0D1117" stroke="#30363D" />
+      <text x="1057" y="67" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">local memory</text>
+    </g>
+
+    <g transform="translate(0 616)">
+      <rect x="46" y="48" width="68" height="68" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2" />
       <text x="80" y="91" text-anchor="middle" fill="#F3AD4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">M</text>
       <rect x="150" y="10" width="1020" height="168" rx="16" fill="url(#card)" stroke="#30363D" />
       <text x="186" y="58" fill="#F0F6FC" font-size="30" font-weight="700">cosmtrek / Mindwalk</text>
@@ -42,7 +53,7 @@
       <text x="1061" y="67" text-anchor="middle" fill="#F3AD4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">visualization</text>
     </g>
 
-    <g transform="translate(0 616)">
+    <g transform="translate(0 816)">
       <rect x="46" y="48" width="68" height="68" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2" />
       <text x="80" y="91" text-anchor="middle" fill="#F3AD4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">A</text>
       <rect x="150" y="10" width="1020" height="168" rx="16" fill="url(#card)" stroke="#30363D" />

@@ -19,12 +19,13 @@
 持续参与 AI Agent、CLI 与开发者工具项目。
 
 <p align="center">
-  <img src="./assets/readme/open-source-trace.svg" width="100%" alt="开源参与轨迹：Vercel Labs Skills、MoonshotAI Kimi Code、cosmtrek Mindwalk 与 yusukebe ax" />
+  <img src="./assets/readme/open-source-trace.svg" width="100%" alt="开源参与轨迹：Vercel Labs Skills、MoonshotAI Kimi Code、vshulcz deja-vu、cosmtrek Mindwalk 与 yusukebe ax" />
 </p>
 
 <p align="center">
   <a href="https://github.com/vercel-labs/skills">Vercel Labs / Skills</a> ·
   <a href="https://github.com/MoonshotAI/kimi-code">MoonshotAI / Kimi Code</a> ·
+  <a href="https://github.com/vshulcz/deja-vu">vshulcz / deja-vu</a> ·
   <a href="https://github.com/cosmtrek/mindwalk">cosmtrek / Mindwalk</a> ·
   <a href="https://github.com/yusukebe/ax">yusukebe / ax</a>
 </p>

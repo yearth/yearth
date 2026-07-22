@@ -1,34 +1,30 @@
 <p align="center">
-  <img src="./assets/readme/profile-hero.png" width="100%" alt="初心 Yearth — 前端 / 产品工程师，关注 AI 工具与开源贡献" />
+  <img src="./assets/readme/profile-hero.png" width="100%" alt="初心 Yearth — 前端与产品工程师，展示 palbreed、kimiusage 和 Mineradio 三件作品" />
 </p>
 
 ## 我的作品
 
-### [palbreed](https://github.com/yearth/palbreed)
+<p align="center">
+  <img src="./assets/readme/project-gallery.svg" width="100%" alt="palbreed、kimiusage 和 Mineradio 三个个人作品的画廊卡片" />
+</p>
 
-从真实离线数据中搜索最短物种路线，并为玩家和 AI Agent 提供稳定、可解释的结构化输出。
-
-`TypeScript` · `CLI` · `Graph Search` · `AI Skill`
-
-### [kimiusage](https://github.com/yearth/kimiusage)
-
-解析本地 Kimi Code 会话记录，在不上传数据的前提下生成按日、周、月和会话聚合的 Token 与成本报告。
-
-`JavaScript` · `Local Data` · `CLI`
-
-### [Mineradio](https://github.com/yearth/Mineradio)
-
-围绕沉浸式音乐体验推进 macOS 适配、测试护栏与大型 Electron 模块的渐进式架构拆分。
-
-`Electron` · `macOS` · `Testing` · `Architecture`
+<p align="center">
+  <a href="https://github.com/yearth/palbreed">palbreed</a> ·
+  <a href="https://github.com/yearth/kimiusage">kimiusage</a> ·
+  <a href="https://github.com/yearth/Mineradio">Mineradio</a>
+</p>
 
 ## 开源参与
 
-- [Vercel Labs / Skills](https://github.com/vercel-labs/skills)
-- [MoonshotAI / Kimi Code](https://github.com/MoonshotAI/kimi-code)
-- [cosmtrek / Mindwalk](https://github.com/cosmtrek/mindwalk)
-- [yusukebe / ax](https://github.com/yusukebe/ax)
+持续参与 AI Agent、CLI 与开发者工具项目。
 
----
+<p align="center">
+  <img src="./assets/readme/open-source-trace.svg" width="100%" alt="开源参与轨迹：Vercel Labs Skills、MoonshotAI Kimi Code、cosmtrek Mindwalk 与 yusukebe ax" />
+</p>
 
-<p align="center"><code>build → verify → contribute → repeat</code></p>
+<p align="center">
+  <a href="https://github.com/vercel-labs/skills">Vercel Labs / Skills</a> ·
+  <a href="https://github.com/MoonshotAI/kimi-code">MoonshotAI / Kimi Code</a> ·
+  <a href="https://github.com/cosmtrek/mindwalk">cosmtrek / Mindwalk</a> ·
+  <a href="https://github.com/yusukebe/ax">yusukebe / ax</a>
+</p>

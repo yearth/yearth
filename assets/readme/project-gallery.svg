@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Yearth 的三个个人作品</title>
+  <desc id="desc">palbreed、kimiusage 和 Mineradio 的并列作品卡片</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161B22" /><stop offset="1" stop-color="#111820" /></linearGradient>
+  </defs>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif">
+    <g transform="translate(18 16) rotate(-.7 184 154)">
+      <rect width="372" height="308" rx="16" fill="url(#card)" stroke="#30363D" />
+      <rect x="0" y="0" width="372" height="5" rx="3" fill="#55D6BE" />
+      <text x="28" y="50" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">palbreed</text>
+      <text x="28" y="98" fill="#F0F6FC" font-size="27" font-weight="700">最短物种路线</text>
+      <text x="28" y="140" fill="#8B949E" font-size="20">从真实离线数据中搜索路线，</text>
+      <text x="28" y="171" fill="#8B949E" font-size="20">为玩家和 AI Agent 提供稳定、</text>
+      <text x="28" y="202" fill="#8B949E" font-size="20">可解释的结构化输出。</text>
+      <text x="28" y="266" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">TypeScript · CLI</text>
+      <text x="28" y="291" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Graph Search</text>
+    </g>
+
+    <g transform="translate(414 8) rotate(.5 184 154)">
+      <rect width="372" height="308" rx="16" fill="url(#card)" stroke="#30363D" />
+      <rect x="0" y="0" width="372" height="5" rx="3" fill="#55D6BE" />
+      <text x="28" y="50" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">kimiusage</text>
+      <text x="28" y="98" fill="#F0F6FC" font-size="27" font-weight="700">本地用量报告</text>
+      <text x="28" y="140" fill="#8B949E" font-size="20">解析本地 Kimi Code 会话记录，</text>
+      <text x="28" y="171" fill="#8B949E" font-size="20">不上传数据，生成 Token 与</text>
+      <text x="28" y="202" fill="#8B949E" font-size="20">成本聚合报告。</text>
+      <text x="28" y="266" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">JavaScript · Local Data</text>
+      <text x="28" y="291" fill="#55D6BE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">CLI</text>
+    </g>
+
+    <g transform="translate(810 18) rotate(.8 184 154)">
+      <rect width="372" height="308" rx="16" fill="url(#card)" stroke="#30363D" />
+      <rect x="0" y="0" width="372" height="5" rx="3" fill="#F3AD4C" />
+      <text x="28" y="50" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">Mineradio</text>
+      <text x="28" y="98" fill="#F0F6FC" font-size="27" font-weight="700">沉浸式音乐体验</text>
+      <text x="28" y="140" fill="#8B949E" font-size="20">推进 macOS 适配、测试护栏，</text>
+      <text x="28" y="171" fill="#8B949E" font-size="20">并对大型 Electron 模块进行</text>
+      <text x="28" y="202" fill="#8B949E" font-size="20">渐进式架构拆分。</text>
+      <text x="28" y="266" fill="#F3AD4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Electron · Testing</text>
+      <text x="28" y="291" fill="#F3AD4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Architecture</text>
+    </g>
+  </g>
+</svg>

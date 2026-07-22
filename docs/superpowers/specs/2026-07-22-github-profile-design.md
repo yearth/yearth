@@ -1,7 +1,7 @@
 # GitHub Profile README 设计规格
 
 日期：2026-07-22  
-状态：设计规格已批准，进入本地实现
+状态：方案 C 画廊版修订已确认，等待书面规格审阅
 
 ## 1. 目标
 
@@ -61,10 +61,9 @@ Profile 的主身份是：
 
 README 按以下顺序组织：
 
-1. **Hero**：头像、姓名、职业定位、一句价值描述、两个项目输出样本。
-2. **我的作品**：三个个人项目的链接与短描述。
-3. **开源参与**：四个上游仓库的完整名称与链接。
-4. **收尾签名**：`build → verify → contribute → repeat`。
+1. **Hero**：头像、姓名、职业定位、一句价值描述、三个项目输出样本组成的 artifact wall。
+2. **我的作品**：三张并列的作品卡片组成项目画廊，并保留可点击的文本链接。
+3. **开源参与**：B × C 混合结构，用纵向轨迹串联四张分层仓库卡片。
 
 不添加目录、长篇自传、技能图标墙、访客计数器或贡献统计。
 
@@ -86,12 +85,13 @@ FRONTEND × OPEN SOURCE × AI TOOLS
 也持续参与 AI Agent 与开发者工具的开源建设。
 ```
 
-Hero 中放置两个真实项目样本：
+Hero 中放置三个真实项目样本：
 
 - `palbreed`：离线最短配种路线，突出 `CLI × AI Skill`。
 - `kimiusage`：本地用量报告，突出 `offline × private`。
+- `Mineradio`：沉浸式音乐空间，突出 `Electron × macOS`。
 
-`Mineradio` 不硬塞进 Hero，放在紧接其后的“我的作品”区域。
+三个样本采用轻微错位和低角度旋转，形成作品标本墙。它们是第一屏的主要视觉证据，不使用泛化 AI 装饰。
 
 ### 输出形式
 
@@ -101,47 +101,31 @@ Hero 中放置两个真实项目样本：
 
 选择 PNG 作为发布格式，是因为 Hero 包含真实头像。SVG 保留为可编辑源，渲染时读取本地头像；GitHub 不需要解析 SVG 内部的远程图片。
 
-Hero 使用 `1200` 单位宽画布，目标高度约 `400–440`。README 以 `width="100%"` 嵌入，并提供能够独立表达用途的 alt 文本。
+Hero 使用 `1200` 单位宽画布，目标高度约 `560–620`，为三张 artifact 卡片保留足够阅读空间。README 以 `width="100%"` 嵌入，并提供能够独立表达用途的 alt 文本。
 
 ## 6. “我的作品”区域
 
-正文使用 Markdown，而不是把可搜索、可复制的描述全部放进图片。
+“我的作品”使用一张 GitHub-safe SVG 画廊板，在同一视觉平面内并列展示三张作品卡片。画廊板不带模拟浏览器窗口、调试标题或外部大边框。
 
-### palbreed
+画廊固定内容：
 
-链接：`https://github.com/yearth/palbreed`
+- `palbreed`：从真实离线数据中搜索最短物种路线，并为玩家和 AI Agent 提供稳定、可解释的结构化输出。技术提示为 `TypeScript · CLI · Graph Search`。
+- `kimiusage`：解析本地 Kimi Code 会话记录，在不上传数据的前提下生成 Token 与成本报告。技术提示为 `JavaScript · Local Data · CLI`。
+- `Mineradio`：围绕沉浸式音乐体验推进 macOS 适配、测试护栏与大型 Electron 模块的渐进式拆分。技术提示为 `Electron · Testing · Architecture`。
 
-描述：
-
-> 从真实离线数据中搜索最短物种路线，并为玩家和 AI Agent 提供稳定、可解释的结构化输出。
-
-技术提示：`TypeScript · CLI · Graph Search · AI Skill`
-
-### kimiusage
-
-链接：`https://github.com/yearth/kimiusage`
-
-描述：
-
-> 解析本地 Kimi Code 会话记录，在不上传数据的前提下生成按日、周、月和会话聚合的 Token 与成本报告。
-
-技术提示：`JavaScript · Local Data · CLI`
-
-### Mineradio
-
-链接：`https://github.com/yearth/Mineradio`
-
-描述：
-
-> 围绕沉浸式音乐体验推进 macOS 适配、测试护栏与大型 Electron 模块的渐进式架构拆分。
-
-技术提示：`Electron · macOS · Testing · Architecture`
-
-三个项目采用纵向、移动端友好的 Markdown 条目。Hero 已承担视觉画廊职责，正文不使用三列长文本表格。
+SVG 之后紧跟一行紧凑 Markdown 导航：[`palbreed`](https://github.com/yearth/palbreed) · [`kimiusage`](https://github.com/yearth/kimiusage) · [`Mineradio`](https://github.com/yearth/Mineradio)。这样视觉画廊加载失败或在窄屏上细节缩小时，三个项目仍能独立点击和识别。
 
 ## 7. “开源参与”区域
 
 只展示参与过的仓库，不展示 PR 数量、合并状态或正在评审的信息。
+
+该区域采用已确认的 B × C 混合结构：
+
+- B 的纵向轨迹负责阅读顺序，用一条细线串联四个节点。
+- C 的卡片层级负责信息表达：完整仓库名最醒目，仓库路径、领域标签与一句上下文逐级弱化。
+- 轨迹表达“开源探索路径”，不虚构具体日期，也不暗示仓库之间存在依赖关系。
+- 不使用包住整个区域的外部大框、模拟终端标题栏或 `SELECTED REPOSITORIES` 调试式标签。
+- 不保留 `$ ls ~/open-source/trace`、`build → verify → contribute` 或三张设计说明卡。
 
 固定顺序：
 
@@ -152,7 +136,14 @@ Hero 使用 `1200` 单位宽画布，目标高度约 `400–440`。README 以 `w
 
 使用完整的 `Vercel Labs / Skills`，而不是只写 `skills`，以提高项目识别度。
 
-该区域采用紧凑的 Markdown 链接列表。链接文本即使在视觉资源加载失败时，也能完整表达开源履历。
+每张轨迹卡片固定包含：
+
+- `Vercel Labs / Skills`：`vercel-labs/skills`，标签 `agent skills`，上下文“面向 Coding Agent 的开放技能生态”。
+- `MoonshotAI / Kimi Code`：`MoonshotAI/kimi-code`，标签 `agent cli`，上下文“下一代 Agentic Coding 命令行工具”。
+- `cosmtrek / Mindwalk`：`cosmtrek/mindwalk`，标签 `visualization`，上下文“将 Coding Agent 会话映射为可探索的代码世界”。
+- `yusukebe / ax`：`yusukebe/ax`，标签 `http cli`，上下文“为 AI 时代重新设计的 curl 风格工具”。
+
+轨迹使用一张无外框、透明背景的 GitHub-safe SVG。SVG 之后保留一行紧凑 Markdown 仓库链接，确保视觉资产加载失败时仍能访问四个上游项目。
 
 ## 8. 视觉系统
 
@@ -188,7 +179,7 @@ Hero 使用 `1200` 单位宽画布，目标高度约 `400–440`。README 以 `w
 
 ### Composition
 
-头像与身份信息先建立人物识别，项目样本随后形成轻量 artifact wall。视觉密度偏克制，不使用霓虹、发光大脑、技能 Logo 墙或泛化的 AI 装饰。
+头像与身份信息先建立人物识别，三个项目样本随后形成 artifact wall；“我的作品”延续并列画廊，“开源参与”改用纵向轨迹，避免重复第三组方格卡片。视觉密度偏克制，不使用霓虹、发光大脑、技能 Logo 墙或泛化的 AI 装饰。
 
 ## 9. GitHub Profile 外围设置建议
 
@@ -213,7 +204,7 @@ Profile README 发布后，建议同步更新 GitHub 资料：
 
 ## 10. 文件结构
 
-目标公开仓库最终命名为 `yearth/yearth`，本地实现仓库为 `products/github-profile`。
+当前公开 Profile 仓库为 `yearth/yearth`，本地实现仓库为 `products/github-profile`。
 
 计划文件：
 
@@ -222,18 +213,20 @@ README.md
 assets/readme/
 ├── avatar.png
 ├── profile-hero.svg
-└── profile-hero.png
+├── profile-hero.png
+├── project-gallery.svg
+└── open-source-trace.svg
 docs/superpowers/specs/
 └── 2026-07-22-github-profile-design.md
 ```
 
-不引入构建框架、前端运行时或第三方统计服务。资产渲染使用本地工具完成，发布仓库只保留 README、可编辑视觉源、发布图片和设计规格。
+不引入构建框架、前端运行时或第三方统计服务。Hero 因包含头像而发布为 PNG；作品画廊与开源轨迹保持为 GitHub-safe SVG。发布仓库只保留 README、头像快照、可编辑视觉源、发布图片和设计规格。
 
 ## 11. 可靠性与降级
 
 - 所有发布资源使用仓库内相对路径。
-- Hero 加载失败时，alt 文本仍能说明身份与核心方向。
-- 项目名称、描述和链接保留在 Markdown 中，不依赖图片传达。
+- 三张视觉资产都提供能独立说明用途的 alt 文本。
+- 三个个人作品与四个上游仓库都保留紧凑 Markdown 链接，不依赖图片完成导航。
 - 不使用会因服务停机、限流或隐私策略改变而失效的远程卡片。
 - 不在 README 中写入需要频繁更新的数字。
 - 头像在发布时保存为本地快照，后续更换 GitHub 头像不会导致 Hero 意外变化。
@@ -251,24 +244,26 @@ docs/superpowers/specs/
 ### 视觉
 
 - Hero 在 GitHub 约 `900px` 内容宽度下层级清楚。
-- Hero 缩放到 `360px` 宽时，姓名、职业定位和核心描述仍可辨认。
+- Hero 缩放到 `360px` 宽时，姓名、职业定位和三个作品名称仍可辨认；细节描述由下方 Markdown 链接降级承接。
 - 深色 Hero 在 GitHub 浅色和深色页面背景上都有明确边界。
-- 头像、文字和项目样本不存在裁切或重叠。
+- 头像、文字和三个项目样本不存在裁切或意外重叠。
+- 作品画廊在 `900px` 下呈现三张并列卡片，项目名与技术提示清晰。
+- 开源轨迹没有外部大框；时间线与四张仓库卡片直接落在页面背景上。
+- 开源轨迹不包含模拟终端标题栏、预览说明、调试标签或设计注释。
 
 ### 技术
 
 - 所有仓库内相对链接可访问。
 - PNG 尺寸与文件大小适合 GitHub README。
-- SVG 源不包含脚本、`foreignObject`、远程字体或远程图片依赖。
+- 三个 SVG 源不包含脚本、`foreignObject`、远程字体或远程图片依赖。
 - README 在图片不可用时仍保留完整的信息与导航能力。
 
 ## 13. 发布边界
 
-设计规格通过后，下一阶段只制定实现计划，不立即发布。
+当前公开仓库 `yearth/yearth` 保留已发布版本，直到画廊修订通过本地预览与验收。
 
 以下操作都需要单独确认：
 
-- 创建公开仓库 `yearth/yearth`。
-- 推送本地提交。
+- 推送画廊修订到 `yearth/yearth`。
 - 修改 GitHub Bio。
 - 调整置顶仓库。

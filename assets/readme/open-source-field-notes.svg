@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="440" viewBox="0 0 1200 440"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Yearth — Open-source field notes</title>
+  <desc id="desc">Yearth is a product engineer making developer tools clearer, safer, and easier to trust, with 18 merged pull requests in July 2026.</desc>
+
+  <defs>
+    <clipPath id="avatar-clip">
+      <circle cx="990" cy="148" r="62"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="440" rx="24" fill="#EEE5D3"/>
+
+  <g id="masthead"
+     font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+     font-size="17" font-weight="700" letter-spacing="2.2" fill="#1C211F">
+    <text x="64" y="50">YEARTH / OPEN-SOURCE FIELD NOTES</text>
+    <text x="1136" y="50" text-anchor="end">JULY 2026 · SHANGHAI</text>
+  </g>
+  <line x1="64" y1="70" x2="1136" y2="70" stroke="#1C211F" stroke-width="3"/>
+
+  <g id="title-block" transform="translate(64 0)">
+    <text x="0" y="112"
+          font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="17" font-weight="700" letter-spacing="2"
+          fill="#A13F2D">PRODUCT ENGINEER · FRONTEND · AGENT TOOLS</text>
+
+    <g font-family="Georgia, Times New Roman, serif"
+       font-size="57" font-weight="500" letter-spacing="-2.4"
+       fill="#1C211F">
+      <text x="0" y="179">I make developer tools</text>
+      <text x="0" y="240">clearer, safer, and</text>
+      <text x="0" y="301">easier to trust.</text>
+    </g>
+
+    <g font-family="Georgia, Times New Roman, serif"
+       font-size="22" fill="#555C57">
+      <text x="0" y="348">I contribute where product experience and engineering correctness meet—</text>
+      <text x="0" y="379">tightening the small seams that make a tool feel thoughtful.</text>
+    </g>
+  </g>
+
+  <line x1="875" y1="102" x2="875" y2="382" stroke="#96988E" stroke-width="1"/>
+
+  <g id="identity">
+    <circle cx="990" cy="148" r="65" fill="#D7D0C1" stroke="#1C211F" stroke-width="2"/>
+    <image href="avatar.png"
+           x="928" y="86" width="124" height="124"
+           preserveAspectRatio="xMidYMid slice"
+           clip-path="url(#avatar-clip)"/>
+
+    <text x="990" y="238" text-anchor="middle"
+          font-family="Georgia, Times New Roman, serif"
+          font-size="24" font-weight="700" fill="#1C211F">初心 Yearth</text>
+    <text x="990" y="266" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+          font-size="17" fill="#555C57">Product engineer</text>
+
+    <line x1="924" y1="291" x2="1056" y2="291" stroke="#96988E" stroke-width="1"/>
+
+    <text x="990" y="345" text-anchor="middle"
+          font-family="Georgia, Times New Roman, serif"
+          font-size="54" fill="#A13F2D">18</text>
+    <text x="990" y="374" text-anchor="middle"
+          font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="15" font-weight="700" letter-spacing="1.3"
+          fill="#555C57">MERGED PRS IN JULY</text>
+  </g>
+</svg>

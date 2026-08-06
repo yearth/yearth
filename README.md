@@ -1,39 +1,33 @@
 <p align="center">
-  <img src="./assets/readme/open-source-field-notes.png" width="100%" alt="Yearth is a product engineer making developer tools clearer, safer, and easier to trust, with 18 merged pull requests in July 2026." />
+  <img src="./assets/readme/profile-workbench.svg" width="100%" alt="Yearth builds local-first tools that make agent workflows observable and trustworthy." />
 </p>
+
+I’m a product engineer working where product experience meets engineering correctness. I build small, local-first tools for agent workflows, then make their behavior explicit enough for people to inspect, understand, and trust.
+
+## Now building
+
+### [Rolecall](https://github.com/yearth/rolecall)
+
+A local-only, read-only panel for seeing what Codex, Claude Code, and OpenCode can actually do on your machine—without exposing prompts, commands, credentials, or transcripts.
+
+### [Velatura](https://github.com/yearth/velatura)
+
+A local-first trace observatory that follows one coding-agent turn from observable context through tool execution to the final response—without pretending missing evidence exists.
+
+## Small tools, specific jobs
+
+- **[SecondEar](https://github.com/yearth/SecondEar)** gives agents timestamped text from public Bilibili videos, preferring native subtitles and falling back to local transcription.
+- **[Palbreed](https://github.com/yearth/palbreed)** finds deterministic shortest breeding routes offline, with explicit constraints and machine-readable results.
+- **[kimiusage](https://github.com/yearth/kimiusage)** turns local Kimi Code session logs into offline usage reports with estimated costs.
 
 ## Selected open-source work
 
-### [Vercel Labs / Skills](https://github.com/vercel-labs/skills)
+- **[ax](https://github.com/yusukebe/ax/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)** — tighter CLI contracts across output modes, numeric flags, authenticated extraction, redirects, media types, and JSON continuation.
+- **[Vercel Labs / Skills](https://github.com/vercel-labs/skills/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)** — full-depth skill updates and new agent integrations.
+- **[Mindwalk](https://github.com/cosmtrek/mindwalk/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)** — Agent Lens, Codex event compatibility, and faithful UTF-8 errors.
 
-Improved full-depth skill updates and expanded the open agent ecosystem with additional integrations. **[4 merged PRs in July 2026](https://github.com/vercel-labs/skills/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)**.
+The recurring theme is small seams with outsized consequences: ambiguous flags, hidden state, lossy traces, and interfaces that imply more certainty than the evidence supports.
 
-_Selected: [full-depth updates](https://github.com/vercel-labs/skills/pull/1705) · [Kimchi](https://github.com/vercel-labs/skills/pull/1707) · [Grok Build](https://github.com/vercel-labs/skills/pull/1708) · [ZCode](https://github.com/vercel-labs/skills/pull/1527)_
+## Away from the terminal
 
-### [yusukebe / ax](https://github.com/yusukebe/ax)
-
-Tightened CLI behavior across flags, media types, redirects, authenticated extraction, and credential caching. **[9 merged PRs in July 2026](https://github.com/yusukebe/ax/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)**.
-
-_Selected: [numeric flags](https://github.com/yusukebe/ax/pull/47) · [credential caching](https://github.com/yusukebe/ax/pull/36) · [authenticated extraction](https://github.com/yusukebe/ax/pull/33) · [JSON media types](https://github.com/yusukebe/ax/pull/41)_
-
-### [cosmtrek / Mindwalk](https://github.com/cosmtrek/mindwalk)
-
-Built Agent Lens for subagent traces and improved Codex event parsing, feature compatibility, and UTF-8 error fidelity. **[5 merged PRs in July 2026](https://github.com/cosmtrek/mindwalk/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)**.
-
-_Selected: [Agent Lens](https://github.com/cosmtrek/mindwalk/pull/12) · [UTF-8 judge errors](https://github.com/cosmtrek/mindwalk/pull/13) · [nested apply_patch events](https://github.com/cosmtrek/mindwalk/pull/8)_
-
-### [MoonshotAI / Kimi Code](https://github.com/MoonshotAI/kimi-code)
-
-Work in review on external status lines, reasoning-only assistant serialization, and dark-mode interface contrast.
-
-_In review: [status line](https://github.com/MoonshotAI/kimi-code/pull/1493) · [reasoning serialization](https://github.com/MoonshotAI/kimi-code/pull/1738) · [dark-mode contrast](https://github.com/MoonshotAI/kimi-code/pull/1750)_
-
-## Small things of my own
-
-[SecondEar](https://github.com/yearth/SecondEar) · [palbreed](https://github.com/yearth/palbreed) · [kimiusage](https://github.com/yearth/kimiusage)
-
-## Off screen
-
-- Recently listening: **[Prophecy](https://music.apple.com/us/album/prophecy-single/6786666545)** — Sān-Z & HOYO-MiX
-- Currently reading: **[How China Works](https://link.springer.com/book/10.1007/978-981-97-0080-6)** — Xiaohuan Lan
-- Currently playing: **[Palworld](https://www.pocketpair.jp/en/games-en/palworld-en/)** · **[Wuthering Waves](https://wutheringwaves.kurogames.com/en/)**
+Game soundtracks, books about products and economies, **Palworld**, and **Wuthering Waves**.

@@ -28,6 +28,17 @@ A local-first trace observatory that follows one coding-agent turn from observab
 
 The recurring theme is small seams with outsized consequences: ambiguous flags, hidden state, lossy traces, and interfaces that imply more certainty than the evidence supports.
 
+## GitHub Roast
+
+<p align="center">
+  <a href="https://ghfind.com/u/yearth?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/yearth?theme=dark&amp;lang=zh" />
+      <img src="https://ghfind.com/api/card/mini/yearth?theme=light&amp;lang=zh" alt="Yearth 的 GitHub 评分卡" width="440" />
+    </picture>
+  </a>
+</p>
+
 ## Away from the terminal
 
 Game soundtracks, books about products and economies, **Palworld**, and **Wuthering Waves**.

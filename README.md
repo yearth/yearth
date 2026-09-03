@@ -1,32 +1,44 @@
-<p align="center">
-  <img src="./assets/readme/profile-workbench.svg" width="100%" alt="Yearth builds local-first tools that make agent workflows observable and trustworthy." />
+<div align="center">
+
+# Hi, I'm Yearth 👋
+
+Product engineer building small, local-first tools that make agent workflows observable and trustworthy.
+
+<p>
+  <img src="https://img.shields.io/badge/Product_Engineer-55D6BE?style=flat-square&logoColor=0B1015" alt="Product Engineer" />
+  <img src="https://img.shields.io/badge/Local--first-55D6BE?style=flat-square&logoColor=0B1015" alt="Local-first" />
+  <img src="https://img.shields.io/badge/Agent_Tooling-55D6BE?style=flat-square&logoColor=0B1015" alt="Agent Tooling" />
+  <img src="https://img.shields.io/badge/Developer_Tools-55D6BE?style=flat-square&logoColor=0B1015" alt="Developer Tools" />
+  <img src="https://img.shields.io/badge/Observability-55D6BE?style=flat-square&logoColor=0B1015" alt="Observability" />
 </p>
 
-I’m a product engineer working where product experience meets engineering correctness. I build small, local-first tools for agent workflows, then make their behavior explicit enough for people to inspect, understand, and trust.
+<p>
+  <img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=gnometerminal&logoColor=white" alt="Codex" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/DeepSeek_Harness-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek Harness" />
+  <img src="https://img.shields.io/badge/OpenCode-111820?style=flat-square&logoColor=white" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Pi-111820?style=flat-square&logoColor=white" alt="Pi" />
+  <img src="https://img.shields.io/badge/Ghostty-3551F3?style=flat-square&logo=ghostty&logoColor=white" alt="Ghostty" />
+  <img src="https://img.shields.io/badge/Warp-01A4FF?style=flat-square&logo=warp&logoColor=white" alt="Warp" />
+  <img src="https://img.shields.io/badge/Otty-111820?style=flat-square&logoColor=white" alt="Otty" />
+</p>
 
-## Now building
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111820" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+</p>
 
-### [Rolecall](https://github.com/yearth/rolecall)
+</div>
 
-A local-only, read-only panel for seeing what Codex, Claude Code, and OpenCode can actually do on your machine—without exposing prompts, commands, credentials, or transcripts.
+## GitHub contributions
 
-### [Velatura](https://github.com/yearth/velatura)
-
-A local-first trace observatory that follows one coding-agent turn from observable context through tool execution to the final response—without pretending missing evidence exists.
-
-## Small tools, specific jobs
-
-- **[SecondEar](https://github.com/yearth/SecondEar)** gives agents timestamped text from public Bilibili videos, preferring native subtitles and falling back to local transcription.
-- **[Palbreed](https://github.com/yearth/palbreed)** finds deterministic shortest breeding routes offline, with explicit constraints and machine-readable results.
-- **[kimiusage](https://github.com/yearth/kimiusage)** turns local Kimi Code session logs into offline usage reports with estimated costs.
-
-## Selected open-source work
-
-- **[ax](https://github.com/yusukebe/ax/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)** — tighter CLI contracts across output modes, numeric flags, authenticated extraction, redirects, media types, and JSON continuation.
-- **[Vercel Labs / Skills](https://github.com/vercel-labs/skills/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)** — full-depth skill updates and new agent integrations.
-- **[Mindwalk](https://github.com/cosmtrek/mindwalk/pulls?q=is%3Apr+author%3Ayearth+is%3Amerged)** — Agent Lens, Codex event compatibility, and faithful UTF-8 errors.
-
-The recurring theme is small seams with outsized consequences: ambiguous flags, hidden state, lossy traces, and interfaces that imply more certainty than the evidence supports.
+<p align="center">
+  <img src="https://ghchart.rshah.org/55d6be/yearth" width="100%" alt="Yearth's GitHub contribution activity over the last year" />
+</p>
 
 ## GitHub Roast
 
@@ -38,7 +50,3 @@ The recurring theme is small seams with outsized consequences: ambiguous flags, 
     </picture>
   </a>
 </p>
-
-## Away from the terminal
-
-Game soundtracks, books about products and economies, **Palworld**, and **Wuthering Waves**.

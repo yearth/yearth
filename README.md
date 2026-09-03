@@ -34,10 +34,15 @@ Product engineer building small, local-first tools that make agent workflows obs
 
 </div>
 
-## GitHub contributions
+## GitHub at a glance
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/55d6be/yearth" width="100%" alt="Yearth's GitHub contribution activity over the last year" />
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=yearth&amp;show_icons=true&amp;rank_icon=github&amp;hide_border=true&amp;theme=transparent" alt="Yearth's GitHub statistics" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yearth&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;theme=transparent" alt="Yearth's most-used languages" />
+  </a>
 </p>
 
 ## GitHub Roast

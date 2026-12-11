@@ -1,57 +1,76 @@
 <div align="center">
 
-# Hi, I'm Yearth 👋
+# Hi, I'm Yearth
 
-Product engineer building small, local-first tools that make agent workflows observable and trustworthy.
+Product engineer building small, local-first macOS utilities &amp; observable AI agent tools.
 
-<p>
-  <img src="https://img.shields.io/badge/Product_Engineer-55D6BE?style=flat-square&logoColor=0B1015" alt="Product Engineer" />
-  <img src="https://img.shields.io/badge/Local--first-55D6BE?style=flat-square&logoColor=0B1015" alt="Local-first" />
-  <img src="https://img.shields.io/badge/Agent_Tooling-55D6BE?style=flat-square&logoColor=0B1015" alt="Agent Tooling" />
-  <img src="https://img.shields.io/badge/Developer_Tools-55D6BE?style=flat-square&logoColor=0B1015" alt="Developer Tools" />
-  <img src="https://img.shields.io/badge/Observability-55D6BE?style=flat-square&logoColor=0B1015" alt="Observability" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=gnometerminal&logoColor=white" alt="Codex" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/DeepSeek_Harness-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek Harness" />
-  <img src="https://img.shields.io/badge/OpenCode-111820?style=flat-square&logoColor=white" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/Pi-111820?style=flat-square&logoColor=white" alt="Pi" />
-  <img src="https://img.shields.io/badge/Ghostty-3551F3?style=flat-square&logo=ghostty&logoColor=white" alt="Ghostty" />
-  <img src="https://img.shields.io/badge/Warp-01A4FF?style=flat-square&logo=warp&logoColor=white" alt="Warp" />
-  <img src="https://img.shields.io/badge/Otty-111820?style=flat-square&logoColor=white" alt="Otty" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111820" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-</p>
+`Swift` · `TypeScript` · `Python` · `Go` · `Local-first` · `Agent Tooling` · `Observability`
 
 </div>
 
-## GitHub at a glance
+---
+
+### Featured · [Meniscus](https://github.com/yearth/meniscus)
+
+> A liquid Dynamic Island notification hub &amp; live synced lyric mini-player for macOS — built in pure Swift without Xcode, uniting **T3 Code**, **Codex**, **Antigravity (`agy`)**, **WeChat**, and system-wide **Now Playing** into one calm top-edge surface.
 
 <p align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=yearth&amp;show_icons=true&amp;rank_icon=github&amp;hide_border=true&amp;theme=transparent" alt="Yearth's GitHub statistics" />
-  </a>
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yearth&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;theme=transparent" alt="Yearth's most-used languages" />
+  <a href="https://github.com/yearth/meniscus">
+    <img src="https://raw.githubusercontent.com/yearth/meniscus/main/docs/assets/hero-demo.gif" width="720" alt="Meniscus — liquid Dynamic Island notification hub and live lyric mini-player for macOS" />
   </a>
 </p>
 
-## GitHub Roast
+### Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/yearth/meniscus">meniscus</a></strong> &nbsp;<code>Swift</code><br />
+      <sub>Native macOS Dynamic Island notification hub with viscous liquid physics, 3 switchable themes, AI agent hooks, and synced LRC lyrics.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/yearth/velatura">velatura</a></strong> &nbsp;<code>TypeScript</code><br />
+      <sub>Local-first observable context and execution trace viewer for coding agents.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/yearth/SecondEar">SecondEar</a></strong> &nbsp;<code>Python</code><br />
+      <sub>Give AI agents a second ear for long-form Bilibili videos.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/yearth/skills">skills</a></strong> &nbsp;<code>JavaScript</code><br />
+      <sub>Personal agent skills customized for practical, repeatable collaboration.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/yearth/dsh-usage">dsh-usage</a></strong> &nbsp;<code>JavaScript</code><br />
+      <sub>Local, auditable usage and estimated-cost accounting for DeepSeek Harness.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/yearth/kimiusage">kimiusage</a></strong> &nbsp;<code>JavaScript</code><br />
+      <sub>Local usage and session reports for Kimi Code.</sub>
+    </td>
+  </tr>
+</table>
+
+### GitHub at a Glance
+
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="160" src="https://github-stats-extended.vercel.app/api?username=yearth&amp;show_icons=true&amp;rank_icon=github&amp;hide_border=true&amp;theme=transparent" alt="Yearth's GitHub statistics" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yearth&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;theme=transparent" alt="Yearth's most-used languages" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://ghfind.com/u/yearth?ref=badge">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/yearth?theme=dark&amp;lang=zh" />
-      <img src="https://ghfind.com/api/card/mini/yearth?theme=light&amp;lang=zh" alt="Yearth 的 GitHub 评分卡" width="440" />
+      <img src="https://ghfind.com/api/card/mini/yearth?theme=light&amp;lang=zh" alt="Yearth 的 GitHub 评分卡" width="430" />
     </picture>
   </a>
 </p>
